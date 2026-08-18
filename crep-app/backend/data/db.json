@@ -1,0 +1,98 @@
+{
+  "users": [
+    { "id": "u-student-demo", "role": "student", "name": "Ayesha Raza", "email": "student@crep.pk", "password": "crep123", "phone": "0301-1234567", "studentType": "university", "educationLevel": "BS Computer Science - 6th Semester", "createdAt": "2026-01-10" },
+    { "id": "u-employer-demo", "role": "employer", "name": "Bilal Ahmed", "email": "employer@crep.pk", "password": "crep123", "companyName": "Systems Limited", "companySize": "1000+", "industry": "IT Services", "createdAt": "2026-01-10" },
+    { "id": "u-institution-demo", "role": "institution", "name": "Dr. Nadia Khan", "email": "institution@crep.pk", "password": "crep123", "institutionName": "Punjab University College of Info. Tech.", "institutionType": "University", "createdAt": "2026-01-10" },
+    { "id": "u-admin-demo", "role": "admin", "name": "CREP Admin", "email": "admin@crep.pk", "password": "crep123", "createdAt": "2026-01-01" },
+
+    { "id": "u-s1", "role": "student", "name": "Hamza Tariq", "email": "hamza.tariq@example.pk", "password": "crep123", "phone": "0302-2223344", "studentType": "post-matric", "educationLevel": "FSc Pre-Engineering, 1st Year", "createdAt": "2026-01-15" },
+    { "id": "u-s2", "role": "student", "name": "Fatima Sheikh", "email": "fatima.sheikh@example.pk", "password": "crep123", "phone": "0333-4455667", "studentType": "switcher", "educationLevel": "BA English Literature (Graduated)", "createdAt": "2026-01-18" },
+    { "id": "u-s3", "role": "student", "name": "Usman Malik", "email": "usman.malik@example.pk", "password": "crep123", "phone": "0345-6677889", "studentType": "university", "educationLevel": "BBA - 5th Semester", "createdAt": "2026-01-20" },
+    { "id": "u-s4", "role": "student", "name": "Zainab Qureshi", "email": "zainab.qureshi@example.pk", "password": "crep123", "phone": "0311-9988776", "studentType": "graduate", "educationLevel": "BS Software Engineering (Graduated)", "createdAt": "2026-01-22" },
+    { "id": "u-s5", "role": "student", "name": "Ali Hassan", "email": "ali.hassan@example.pk", "password": "crep123", "phone": "0321-3344556", "studentType": "switcher", "educationLevel": "DAE Mechanical (Career Switcher)", "createdAt": "2026-01-25" },
+
+    { "id": "u-e1", "role": "employer", "name": "Sana Farooq", "email": "hr@techlogix.pk", "password": "crep123", "companyName": "TechLogix Pakistan", "companySize": "500-1000", "industry": "Software Development", "createdAt": "2026-01-12" },
+    { "id": "u-e2", "role": "employer", "name": "Omar Siddiqui", "email": "careers@netsol.pk", "password": "crep123", "companyName": "NetSol Technologies", "companySize": "1000+", "industry": "FinTech", "createdAt": "2026-01-14" },
+    { "id": "u-e3", "role": "employer", "name": "Mahnoor Iqbal", "email": "jobs@daraz.pk", "password": "crep123", "companyName": "Daraz Pakistan", "companySize": "1000+", "industry": "E-Commerce", "createdAt": "2026-01-16" },
+
+    { "id": "u-i1", "role": "institution", "name": "Prof. Tariq Mehmood", "email": "admin@ned.edu.pk", "password": "crep123", "institutionName": "NED University of Engineering & Technology", "institutionType": "University", "createdAt": "2026-01-08" }
+  ],
+
+  "trainings": [
+    { "id": "tr-1", "title": "QA & Manual Testing Fundamentals", "subject": "Software Quality", "skill": "QA Testing", "difficulty": "Beginner", "forSwitchers": true, "duration": "4 weeks", "description": "Learn manual testing, test case writing, and bug reporting using real project workflows." },
+    { "id": "tr-2", "title": "Digital Marketing Bootcamp", "subject": "Marketing", "skill": "Digital Marketing", "difficulty": "Beginner", "forSwitchers": true, "duration": "5 weeks", "description": "SEO, social media ads, content strategy, and analytics for beginners with no prior marketing background." },
+    { "id": "tr-3", "title": "UI/UX Design Essentials", "subject": "Design", "skill": "UI/UX Design", "difficulty": "Beginner", "forSwitchers": true, "duration": "6 weeks", "description": "Figma-based design fundamentals, wireframing, prototyping, and usability principles." },
+    { "id": "tr-4", "title": "No-Code App Development", "subject": "Product", "skill": "No-Code Development", "difficulty": "Beginner", "forSwitchers": true, "duration": "3 weeks", "description": "Build functional apps using Bubble and Glide without writing code." },
+    { "id": "tr-5", "title": "IT Support & Helpdesk Essentials", "subject": "IT Operations", "skill": "IT Support", "difficulty": "Beginner", "forSwitchers": true, "duration": "4 weeks", "description": "Troubleshooting, ticketing systems, and networking basics for IT support roles." },
+    { "id": "tr-6", "title": "Data Analysis with Excel & SQL", "subject": "Data", "skill": "Data Analysis", "difficulty": "Intermediate", "forSwitchers": true, "duration": "6 weeks", "description": "Practical data analysis using Excel, SQL queries, and dashboard building." },
+    { "id": "tr-7", "title": "Applied Web Development (MERN)", "subject": "Computer Science", "skill": "Web Development", "difficulty": "Intermediate", "forSwitchers": false, "duration": "8 weeks", "description": "Build full-stack projects using MongoDB, Express, React, and Node.js." },
+    { "id": "tr-8", "title": "Intro to Programming Logic", "subject": "Computer Science", "skill": "Programming Fundamentals", "difficulty": "Beginner", "forSwitchers": false, "duration": "3 weeks", "description": "Core programming logic for FSc/ICS students exploring computer science." }
+  ],
+
+  "enrollments": [
+    { "id": "en-1", "userId": "u-student-demo", "trainingId": "tr-7", "status": "in-progress", "progress": 62 },
+    { "id": "en-2", "userId": "u-student-demo", "trainingId": "tr-6", "status": "completed", "progress": 100 },
+    { "id": "en-3", "userId": "u-s2", "trainingId": "tr-2", "status": "completed", "progress": 100 },
+    { "id": "en-4", "userId": "u-s3", "trainingId": "tr-1", "status": "in-progress", "progress": 40 },
+    { "id": "en-5", "userId": "u-s4", "trainingId": "tr-7", "status": "completed", "progress": 100 },
+    { "id": "en-6", "userId": "u-s5", "trainingId": "tr-5", "status": "in-progress", "progress": 20 }
+  ],
+
+  "internships": [
+    { "id": "in-1", "title": "QA Intern", "company": "TechLogix Pakistan", "location": "Lahore (Hybrid)", "stipend": "PKR 25,000/month", "skills": ["QA Testing", "Bug Reporting"], "employerId": "u-e1", "description": "Assist the QA team with manual testing of enterprise web applications." },
+    { "id": "in-2", "title": "Digital Marketing Intern", "company": "Daraz Pakistan", "location": "Karachi (On-site)", "stipend": "PKR 20,000/month", "skills": ["Digital Marketing", "Content Strategy"], "employerId": "u-e3", "description": "Support the growth marketing team on campaigns and analytics reporting." },
+    { "id": "in-3", "title": "Frontend Development Intern", "company": "NetSol Technologies", "location": "Lahore (On-site)", "stipend": "PKR 30,000/month", "skills": ["Web Development", "React"], "employerId": "u-e2", "description": "Work on internal dashboards using React and REST APIs." },
+    { "id": "in-4", "title": "UI/UX Design Intern", "company": "Systems Limited", "location": "Lahore (Remote)", "stipend": "PKR 22,000/month", "skills": ["UI/UX Design", "Figma"], "employerId": "u-employer-demo", "description": "Design product screens and prototypes with the product design team." },
+    { "id": "in-5", "title": "Data Analyst Intern", "company": "TechLogix Pakistan", "location": "Lahore (Hybrid)", "stipend": "PKR 28,000/month", "skills": ["Data Analysis", "SQL"], "employerId": "u-e1", "description": "Build reporting dashboards and analyze operational data." },
+    { "id": "in-6", "title": "IT Support Intern", "company": "NetSol Technologies", "location": "Lahore (On-site)", "stipend": "PKR 18,000/month", "skills": ["IT Support"], "employerId": "u-e2", "description": "Support the internal IT helpdesk with troubleshooting and ticket resolution." }
+  ],
+
+  "internshipApplications": [
+    { "id": "ia-1", "userId": "u-student-demo", "internshipId": "in-5", "status": "completed" },
+    { "id": "ia-2", "userId": "u-s4", "internshipId": "in-3", "status": "completed" },
+    { "id": "ia-3", "userId": "u-s2", "internshipId": "in-2", "status": "in-progress" },
+    { "id": "ia-4", "userId": "u-s3", "internshipId": "in-1", "status": "applied" },
+    { "id": "ia-5", "userId": "u-s5", "internshipId": "in-6", "status": "accepted" }
+  ],
+
+  "jobs": [
+    { "id": "job-1", "title": "Junior QA Engineer", "company": "TechLogix Pakistan", "location": "Lahore", "salary": "PKR 70,000 - 90,000", "skills": ["QA Testing"], "employerId": "u-e1", "ratingThreshold": 3.5 },
+    { "id": "job-2", "title": "Frontend Developer (React)", "company": "NetSol Technologies", "location": "Lahore", "salary": "PKR 120,000 - 160,000", "skills": ["Web Development", "React"], "employerId": "u-e2", "ratingThreshold": 4.0 },
+    { "id": "job-3", "title": "Digital Marketing Associate", "company": "Daraz Pakistan", "location": "Karachi", "salary": "PKR 80,000 - 100,000", "skills": ["Digital Marketing"], "employerId": "u-e3", "ratingThreshold": 3.0 },
+    { "id": "job-4", "title": "Data Analyst", "company": "TechLogix Pakistan", "location": "Lahore", "salary": "PKR 100,000 - 130,000", "skills": ["Data Analysis", "SQL"], "employerId": "u-e1", "ratingThreshold": 4.0 },
+    { "id": "job-5", "title": "UI/UX Designer", "company": "Systems Limited", "location": "Lahore (Remote)", "salary": "PKR 90,000 - 120,000", "skills": ["UI/UX Design"], "employerId": "u-employer-demo", "ratingThreshold": 3.5 },
+    { "id": "job-6", "title": "IT Support Executive", "company": "NetSol Technologies", "location": "Lahore", "salary": "PKR 60,000 - 75,000", "skills": ["IT Support"], "employerId": "u-e2", "ratingThreshold": 3.0 }
+  ],
+
+  "jobApplications": [
+    { "id": "ja-1", "userId": "u-student-demo", "jobId": "job-4", "status": "shortlisted" },
+    { "id": "ja-2", "userId": "u-s4", "jobId": "job-2", "status": "interview" },
+    { "id": "ja-3", "userId": "u-s2", "jobId": "job-3", "status": "applied" }
+  ],
+
+  "passports": {
+    "u-student-demo": { "skills": ["Data Analysis", "SQL", "Excel", "Web Development"], "projects": [{ "title": "Sales Dashboard for Local Retailer", "description": "Built a PKR sales tracking dashboard using SQL and Excel for a Lahore-based retail shop." }], "badges": ["Verified Skill: Data Analysis", "Completed Internship: TechLogix Pakistan"], "crepRating": 4.3, "ratingBreakdown": { "reliability": 4.5, "skillAccuracy": 4.2, "communication": 4.1 }, "publicSlug": "ayesha-raza-crep" },
+    "u-s2": { "skills": ["Digital Marketing", "Content Strategy"], "projects": [], "badges": ["Completed Training: Digital Marketing Bootcamp"], "crepRating": 3.6, "ratingBreakdown": { "reliability": 3.7, "skillAccuracy": 3.5, "communication": 3.6 }, "publicSlug": "fatima-sheikh-crep" },
+    "u-s3": { "skills": ["QA Testing"], "projects": [], "badges": [], "crepRating": 0, "ratingBreakdown": { "reliability": 0, "skillAccuracy": 0, "communication": 0 }, "publicSlug": "usman-malik-crep" },
+    "u-s4": { "skills": ["Web Development", "React", "Node.js"], "projects": [{ "title": "Internal Dashboard Revamp", "description": "Rebuilt an internal analytics dashboard for NetSol using React during internship." }], "badges": ["Verified Skill: Web Development", "Completed Internship: NetSol Technologies"], "crepRating": 4.7, "ratingBreakdown": { "reliability": 4.8, "skillAccuracy": 4.6, "communication": 4.6 }, "publicSlug": "zainab-qureshi-crep" },
+    "u-s5": { "skills": ["IT Support"], "projects": [], "badges": [], "crepRating": 0, "ratingBreakdown": { "reliability": 0, "skillAccuracy": 0, "communication": 0 }, "publicSlug": "ali-hassan-crep" }
+  },
+
+  "verifications": [
+    { "id": "v-1", "userId": "u-student-demo", "type": "skill", "label": "Data Analysis", "status": "verified", "evidence": "Certificate + completed internship deliverables", "submittedAt": "2026-02-01" },
+    { "id": "v-2", "userId": "u-s3", "type": "course", "label": "QA & Manual Testing Fundamentals", "status": "pending", "evidence": "Course completion screenshot", "submittedAt": "2026-02-10" },
+    { "id": "v-3", "userId": "u-s5", "type": "course", "label": "IT Support & Helpdesk Essentials", "status": "pending", "evidence": "Progress report from instructor", "submittedAt": "2026-02-12" },
+    { "id": "v-4", "userId": "u-s2", "type": "internship", "label": "Digital Marketing Intern - Daraz Pakistan", "status": "pending", "evidence": "Supervisor confirmation email", "submittedAt": "2026-02-14" }
+  ],
+
+  "ratings": [
+    { "id": "r-1", "employerId": "u-e1", "candidateId": "u-student-demo", "reliability": 4.5, "skillAccuracy": 4.2, "communication": 4.1, "review": "Ayesha delivered accurate reporting dashboards ahead of schedule and communicated proactively.", "createdAt": "2026-02-20" },
+    { "id": "r-2", "employerId": "u-e2", "candidateId": "u-s4", "reliability": 4.8, "skillAccuracy": 4.6, "communication": 4.6, "review": "Zainab was a strong contributor to the frontend rebuild, highly reliable and technically sharp.", "createdAt": "2026-02-22" }
+  ],
+
+  "cohorts": [
+    { "id": "co-1", "institutionId": "u-institution-demo", "name": "BS-CS Batch 2023 (Career Readiness Track)", "studentIds": ["u-student-demo", "u-s3"] },
+    { "id": "co-2", "institutionId": "u-institution-demo", "name": "BBA Batch 2024 (Employability Track)", "studentIds": ["u-s2"] },
+    { "id": "co-3", "institutionId": "u-i1", "name": "Software Engineering Final Year 2026", "studentIds": ["u-s4", "u-s5"] }
+  ]
+}

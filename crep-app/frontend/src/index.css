@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+@layer components {
+  .page-title {
+    @apply text-2xl font-bold text-navy-900;
+  }
+  .section-heading {
+    @apply text-base font-semibold text-navy-800;
+  }
+  .body-text {
+    @apply text-sm text-gray-600;
+  }
+}
